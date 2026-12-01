@@ -1373,6 +1373,8 @@ and approves. Mosaic (web + the published app) is the pilot for the method.
   workflow section in `CLAUDE.md`, `docs/STATE.md` (current state), `docs/NEXT-SESSION.md` (queue,
   t01–t12 and pilot tasks p1–p6), `docs/GOTCHAS.md`, `docs/COSTS.md`, `docs/ACCOUNTS.md`,
   `docs/ROADMAP.md`, and CI on pull requests.
+- **2026-12-01, t00 merged** (Carles): web PR #1, mobile PR #2. CI green on both; the production
+  build after the merge is live. t01 step 1 done the same day.
 - **From now on:** this file stays the history and backlog (append under the task, as before).
   Current state is `docs/STATE.md`; what runs next is `docs/NEXT-SESSION.md`. Open items here get
   scheduled there only when Carles decides.

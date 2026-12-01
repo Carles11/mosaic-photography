@@ -3,12 +3,12 @@
 > The current, true state in one page. Update it at the end of every session.
 > History and findings stay in `docs/TASKS.md`. The queue is `docs/NEXT-SESSION.md`.
 > This repo is public: no secrets, account IDs or email addresses here.
-> Last updated: 2026-12-01 (t00)
+> Last updated: 2026-12-01 (t00 close-out)
 
 ## Phase
 
-Migration to full-automation, pilot project for the method. t00 (this working layer) is in review: web PR #1, mobile PR #2.
-**t01 comes first and is open:** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
+Migration to full-automation, pilot project for the method. t00 (this working layer) was merged by Carles on 2026-12-01: web PR #1 (`a921060`), mobile PR #2 (`60f070c`). The production build that followed is live (site answers 200, sitemap index `lastmod` 2026-12-01T18:01Z).
+**t01 comes first and is in progress (step 1 done 2026-12-01):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
 
 ## Repos
 
