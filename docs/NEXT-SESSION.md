@@ -17,7 +17,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t01 — Security task (in progress, first)
 
-- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Step 2 (t02) done 2026-12-01. Next: step 3.
+- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Steps 2 (t02) and 3 done 2026-12-01. Next: step 4 (mobile). Before step 5: the throwaway-account deletion check (t02) must pass, because the function now uses the new secret key.
 - **Out of scope:** schema or RLS changes.
 - **accepted on:** live site + the Google Play app on a physical device.
 - **model:** opus · **effort:** high · **merge:** ok+review · **run:** attended
