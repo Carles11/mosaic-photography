@@ -3,12 +3,12 @@
 > The current, true state in one page. Update it at the end of every session.
 > History and findings stay in `docs/TASKS.md`. The queue is `docs/NEXT-SESSION.md`.
 > This repo is public: no secrets, account IDs or email addresses here.
-> Last updated: 2026-12-01 (t00 close-out)
+> Last updated: 2026-12-01 (t02 session)
 
 ## Phase
 
 Migration to full-automation, pilot project for the method. t00 (this working layer) was merged by Carles on 2026-12-01: web PR #1 (`a921060`), mobile PR #2 (`60f070c`). The production build that followed is live (site answers 200, sitemap index `lastmod` 2026-12-01T18:01Z).
-**t01 comes first and is in progress (step 1 done 2026-12-01):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
+**t01 comes first and is in progress (step 1 done 2026-12-01; step 2 = t02, mobile PR #3 open, waiting for Carles):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
 
 ## Repos
 
@@ -36,7 +36,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 
 ## Web hosting (AWS Amplify, Frankfurt)
 
-- Connected branches: `main` (production, `www.mosaic.photography`) and `beta-deploy` (stale, last deployed mid-2026; candidate to disconnect in t05).
+- Connected branches: `main` (production, `www.mosaic.photography`) and `beta-deploy` (stale, last deployed mid-2026). Carles decided on 2026-12-01 to disconnect it; he does it in the Amplify console (not done yet).
 - PR previews: **disabled** on both branches.
 - Rollback: Amplify console → branch `main` → Deployments → pick the previous one → "Redeploy this version". Carles only; the agent has no AWS access.
 - Environment variable names (values live in the Amplify console): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `INDEXNOW_KEY`, `INDEXNOW_ADMIN_SECRET`, `AWIN_PUBLISHER_ID`, `NEXT_PUBLIC_BUILD_ID`, `NODE_VERSION`. `NODE_ENV` is not set there (see t12).
@@ -56,7 +56,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 - Last updates on `production`: group `abc21b91` (2026-11-10, iOS only, runtime 1.4.0) and group `65659862` (2026-09, Android + iOS, runtime 1.4.0). **No update exists for runtime 1.4.1.**
 - `runtimeVersion` is a hand-maintained string in `app.config.js`. `master` is 1.4.1, so an OTA from `master` reaches Android 31 only.
 - The app does not run in Expo Go (native modules). Everything visual is accepted in a development build. The existing Android development build is runtime 1.4.0; a new one for 1.4.1 is authorised (2026-12-01) and is t06.
-- `preview.yml` (mobile repo) publishes each PR as an EAS Update on branch `pr-<n>`. **It skips itself today: `EXPO_TOKEN` is not set as an Actions secret in the mobile repo** (seen in the run on mobile PR #2). Carles adds it; its publish path is proven in t06.
+- `preview.yml` (mobile repo) publishes each PR as an EAS Update on branch `pr-<n>`. It skipped itself on mobile PR #2 because `EXPO_TOKEN` was missing. **Carles added `EXPO_TOKEN` as an Actions secret on 2026-12-01**; confirmed on mobile PR #3: the update is published on branch `pr-3`, but the step then fails (see GOTCHAS, fixed in t06), so the PR comment with the QR code is not posted yet.
 - Expo Simulators: available for `carles-labs`. The minute counter is shared by all projects and lives outside the repos (`expo-sim-usage.md` in Carles's secrets folder). Mosaic sessions so far: none.
 
 ## Rollback today
@@ -82,4 +82,4 @@ Both repos are public. Neither default branch is protected (see the log at the e
 
 | Date | Repo | PR / commit | What would have blocked | What happened |
 |---|---|---|---|---|
-| — | — | — | — | none yet |
+| 2026-12-01 | mobile | PR #3 (t02) | `preview / update` red: workflow bug, unrelated to the diff (GOTCHAS, t06) | open; Carles decides on the merge |
