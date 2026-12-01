@@ -7,7 +7,7 @@
 
 ## Phase
 
-Migration to full-automation, pilot project for the method. t00 (this working layer) is in review.
+Migration to full-automation, pilot project for the method. t00 (this working layer) is in review: web PR #1, mobile PR #2.
 **t01 comes first and is open:** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project doc `claude/2026-12-01-auditoria-full-automation.md`.
 
 ## Repos
@@ -56,6 +56,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 - Last updates on `production`: group `abc21b91` (2026-11-10, iOS only, runtime 1.4.0) and group `65659862` (2026-09, Android + iOS, runtime 1.4.0). **No update exists for runtime 1.4.1.**
 - `runtimeVersion` is a hand-maintained string in `app.config.js`. `master` is 1.4.1, so an OTA from `master` reaches Android 31 only.
 - The app does not run in Expo Go (native modules). Everything visual is accepted in a development build. The existing Android development build is runtime 1.4.0; a new one for 1.4.1 is authorised (2026-12-01) and is t06.
+- `preview.yml` (mobile repo) publishes each PR as an EAS Update on branch `pr-<n>`. **It skips itself today: `EXPO_TOKEN` is not set as an Actions secret in the mobile repo** (seen in the run on mobile PR #2). Carles adds it; its publish path is proven in t06.
 - Expo Simulators: available for `carles-labs`. The minute counter is shared by all projects and lives outside the repos (`expo-sim-usage.md` in Carles's secrets folder). Mosaic sessions so far: none.
 
 ## Rollback today
