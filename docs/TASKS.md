@@ -1385,6 +1385,7 @@ and approves. Mosaic (web + the published app) is the pilot for the method.
 - **2026-12-01, t02 deployed:** PR #3 merged (`3f85797`), function deployed from the dashboard,
   legacy JWT verification off; a made-up token gets 401 from the function. Throwaway-account
   deletion still to be checked in a development build (t06 pass).
+- **2026-12-01:** stale Amplify branch `beta-deploy` disconnected (Carles's decision); only `main` is connected.
 
 Porting to mobile: the mobile repo gets its own `CLAUDE.md`, CI and a preview workflow in the
 sibling t00 PR; it uses the docs in this repo.
