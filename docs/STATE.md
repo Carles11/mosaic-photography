@@ -8,7 +8,7 @@
 ## Phase
 
 Migration to full-automation, pilot project for the method. t00 (this working layer) was merged by Carles on 2026-12-01: web PR #1 (`a921060`), mobile PR #2 (`60f070c`). The production build that followed is live (site answers 200, sitemap index `lastmod` 2026-12-01T18:01Z).
-**t01 comes first and is in progress (step 1 done 2026-12-01; step 2 = t02, mobile PR #3 open, waiting for Carles):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
+**t01 comes first and is in progress (steps 1–2 done 2026-12-01; step 2 = t02, mobile PR #3 merged and deployed):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
 
 ## Repos
 
@@ -82,4 +82,4 @@ Both repos are public. Neither default branch is protected (see the log at the e
 
 | Date | Repo | PR / commit | What would have blocked | What happened |
 |---|---|---|---|---|
-| 2026-12-01 | mobile | PR #3 (t02) | `preview / update` red: workflow bug, unrelated to the diff (GOTCHAS, t06) | open; Carles decides on the merge |
+| 2026-12-01 | mobile | PR #3 (t02) | `preview / update` red: workflow bug, unrelated to the diff (GOTCHAS, t06) | merged with Carles's ok (`bundle` green) |
