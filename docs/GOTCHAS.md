@@ -27,6 +27,7 @@
 - **EAS build artifacts expire after about 30 days.** The store keeps its own copy; EAS does not.
 - **Typecheck and lint do not run today** (config errors), so a green mobile CI only means "the bundle builds" until t03.
 - **openCode under WSL writes CRLF**; the repo is LF. A file can show as fully modified with no real change. Check with `git diff --ignore-cr-at-eol` before trusting the diff.
+- **`preview.yml` fails after publishing** (seen on mobile PR #3). `expo/expo-github-action/preview` splits the command itself, and the `#` in `--message "PR #3"` swallows the rest, including the `--json` the action appends. The update is published; parsing its output fails, so no PR comment. Fix: a message without `#` or spaces, e.g. `--message pr-<n>` (t06).
 - **Play service account key is a local file** on Carles's PC (git-ignored). CI cannot submit to Google Play until it is uploaded to EAS credentials.
 
 ## Shared database (Supabase)

@@ -58,7 +58,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t06 — Mobile preview end to end
 
-- **Goal:** build the Android development build for runtime 1.4.1 (authorised 2026-12-01) and prove `preview.yml` end to end: PR → EAS update on branch `pr-<n>` → opened in the development build on an Expo Simulator.
+- **Goal:** fix the `preview.yml` message (GOTCHAS: `#` breaks the action's parsing), build the Android development build for runtime 1.4.1 (authorised 2026-12-01) and prove `preview.yml` end to end: PR → EAS update on branch `pr-<n>` → opened in the development build on an Expo Simulator.
 - **Out of scope:** iOS, store builds.
 - **accepted on:** development build on simulator.
 - **model:** opus · **effort:** medium · **merge:** ok · **run:** attended (uses build credit and simulator minutes)

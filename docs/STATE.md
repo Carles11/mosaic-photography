@@ -56,7 +56,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 - Last updates on `production`: group `abc21b91` (2026-11-10, iOS only, runtime 1.4.0) and group `65659862` (2026-09, Android + iOS, runtime 1.4.0). **No update exists for runtime 1.4.1.**
 - `runtimeVersion` is a hand-maintained string in `app.config.js`. `master` is 1.4.1, so an OTA from `master` reaches Android 31 only.
 - The app does not run in Expo Go (native modules). Everything visual is accepted in a development build. The existing Android development build is runtime 1.4.0; a new one for 1.4.1 is authorised (2026-12-01) and is t06.
-- `preview.yml` (mobile repo) publishes each PR as an EAS Update on branch `pr-<n>`. It skipped itself on mobile PR #2 because `EXPO_TOKEN` was missing. **Carles added `EXPO_TOKEN` as an Actions secret on 2026-12-01**; the first mobile PR run after that confirms it, and the full publish path is proven in t06.
+- `preview.yml` (mobile repo) publishes each PR as an EAS Update on branch `pr-<n>`. It skipped itself on mobile PR #2 because `EXPO_TOKEN` was missing. **Carles added `EXPO_TOKEN` as an Actions secret on 2026-12-01**; confirmed on mobile PR #3: the update is published on branch `pr-3`, but the step then fails (see GOTCHAS, fixed in t06), so the PR comment with the QR code is not posted yet.
 - Expo Simulators: available for `carles-labs`. The minute counter is shared by all projects and lives outside the repos (`expo-sim-usage.md` in Carles's secrets folder). Mosaic sessions so far: none.
 
 ## Rollback today
@@ -82,4 +82,4 @@ Both repos are public. Neither default branch is protected (see the log at the e
 
 | Date | Repo | PR / commit | What would have blocked | What happened |
 |---|---|---|---|---|
-| — | — | — | — | none yet |
+| 2026-12-01 | mobile | PR #3 (t02) | `preview / update` red: workflow bug, unrelated to the diff (GOTCHAS, t06) | open; Carles decides on the merge |
