@@ -8,7 +8,7 @@
 ## Phase
 
 Migration to full-automation, pilot project for the method. t00 (this working layer) is in review: web PR #1, mobile PR #2.
-**t01 comes first and is open:** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project doc `claude/2026-12-01-auditoria-full-automation.md`.
+**t01 comes first and is open:** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
 
 ## Repos
 

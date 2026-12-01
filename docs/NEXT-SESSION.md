@@ -17,7 +17,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t01 — Security task (open, first)
 
-- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-auditoria-full-automation.md` (section 0), not in this public repo. Step 1 was handed to Carles on 2026-12-01.
+- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 was handed to Carles on 2026-12-01.
 - **Out of scope:** schema or RLS changes.
 - **accepted on:** live site + the Google Play app on a physical device.
 - **model:** opus · **effort:** high · **merge:** ok+review · **run:** attended
