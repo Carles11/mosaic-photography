@@ -36,7 +36,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 
 ## Web hosting (AWS Amplify, Frankfurt)
 
-- Connected branches: `main` (production, `www.mosaic.photography`) and `beta-deploy` (stale, last deployed mid-2026). Carles decided on 2026-12-01 to disconnect it; he does it in the Amplify console (not done yet).
+- Connected branch: `main` only (production, `www.mosaic.photography`). The stale `beta-deploy` branch was disconnected on 2026-12-01 (Carles's decision; the Git branch is untouched).
 - PR previews: **disabled** on both branches.
 - Rollback: Amplify console → branch `main` → Deployments → pick the previous one → "Redeploy this version". Carles only; the agent has no AWS access.
 - Environment variable names (values live in the Amplify console): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `INDEXNOW_KEY`, `INDEXNOW_ADMIN_SECRET`, `AWIN_PUBLISHER_ID`, `NEXT_PUBLIC_BUILD_ID`, `NODE_VERSION`. `NODE_ENV` is not set there (see t12).
