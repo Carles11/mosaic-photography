@@ -14,6 +14,7 @@
 - **Use `yarn tsc`, never `npx tsc`** (RUNBOOKS routine 3).
 - **History was rewritten on 2026-10-20** (snapshot purge, Task 4 #1). Never push from a clone made before that date; re-clone.
 - **Amplify variables apply to every connected branch.** A second branch or a preview gets the production keys unless it has its own overrides.
+- **Changing an Amplify variable deploys nothing.** The new value is used only by the next build: redeploy `main` (Deployments → "Redeploy this version") and check the live site.
 - **Leftovers from other hosts** are still in the repo and are not used: `vercel.json`, the `vercel-build` and `pages:build` scripts, `next-sitemap.config.js`, `workspaces.json`. Do not wire anything to them.
 
 ## Mobile
@@ -37,6 +38,7 @@
 - **The Free plan has no automatic backups.** Before a risky migration, export the affected table to CSV outside git, as done for 013.
 - **Web and mobile read the same tables.** A column change needs both checked; the store app cannot be updated instantly.
 - **Never add `net` or `vault` to the exposed schemas** (RUNBOOKS routine 7).
+- **The dashboard's Code tab is empty for functions deployed with the CLI.** Pasting there needs a new `index.ts` ("Add File") first; download the current version before deploying (done for `delete-user`, 2026-12-01).
 - **Supabase retires the legacy API keys in early 2027** (dashboard notice, seen 2026-12-01). The move to the new keys is part of t01.
 
 ## Working method

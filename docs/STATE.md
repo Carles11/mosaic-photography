@@ -8,7 +8,7 @@
 ## Phase
 
 Migration to full-automation, pilot project for the method. t00 (this working layer) was merged by Carles on 2026-12-01: web PR #1 (`a921060`), mobile PR #2 (`60f070c`). The production build that followed is live (site answers 200, sitemap index `lastmod` 2026-12-01T18:01Z).
-**t01 comes first and is in progress (steps 1–2 done 2026-12-01; step 2 = t02, mobile PR #3 merged and deployed):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
+**t01 comes first and is in progress (steps 1–3 done 2026-12-01; step 2 = t02, mobile PR #3 merged and deployed):** a security task whose details are deliberately kept out of this public repo until it is closed. They are in the Claude project docs `claude/2026-12-01-t01-plan-y-anexo.md` (plan) and `claude/2026-12-01-auditoria-full-automation.md` (audit).
 
 ## Repos
 
@@ -39,6 +39,7 @@ Both repos are public. Neither default branch is protected (see the log at the e
 - Connected branch: `main` only (production, `www.mosaic.photography`). The stale `beta-deploy` branch was disconnected on 2026-12-01 (Carles's decision; the Git branch is untouched).
 - PR previews: **disabled** on both branches.
 - Rollback: Amplify console → branch `main` → Deployments → pick the previous one → "Redeploy this version". Carles only; the agent has no AWS access.
+- Since 2026-12-01 (t01 step 3) `NEXT_PUBLIC_SUPABASE_ANON_KEY` holds the Supabase publishable key and `SUPABASE_SERVICE_ROLE_KEY` the secret key (names unchanged). Production redeployed (deployment 183) and checked live.
 - Environment variable names (values live in the Amplify console): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `INDEXNOW_KEY`, `INDEXNOW_ADMIN_SECRET`, `AWIN_PUBLISHER_ID`, `NEXT_PUBLIC_BUILD_ID`, `NODE_VERSION`. `NODE_ENV` is not set there (see t12).
 
 ## Mobile: stores and EAS (checked 2026-12-01)
