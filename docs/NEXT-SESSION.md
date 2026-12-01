@@ -2,7 +2,7 @@
 
 > One task per session, top to bottom unless Carles reorders. State is in `docs/STATE.md`.
 > Open items from `docs/TASKS.md` (Tasks 1–5, the Task 4 "Later" list) stay there; they get the fields below when Carles schedules them. Nothing moves here from `docs/IDEAS.md` without his decision.
-> Last updated: 2026-12-01 (t00)
+> Last updated: 2026-12-01 (t00 close-out)
 
 ## Task format
 
@@ -15,9 +15,9 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ---
 
-## t01 — Security task (open, first)
+## t01 — Security task (in progress, first)
 
-- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 was handed to Carles on 2026-12-01.
+- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Next: step 2.
 - **Out of scope:** schema or RLS changes.
 - **accepted on:** live site + the Google Play app on a physical device.
 - **model:** opus · **effort:** high · **merge:** ok+review · **run:** attended
