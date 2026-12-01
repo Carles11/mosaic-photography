@@ -1379,6 +1379,9 @@ and approves. Mosaic (web + the published app) is the pilot for the method.
   Current state is `docs/STATE.md`; what runs next is `docs/NEXT-SESSION.md`. Open items here get
   scheduled there only when Carles decides.
 - **Open first:** t01, a security task; its details are kept out of this public repo until closed.
+- **2026-12-01, t02:** mobile PR #3 (`t02-delete-user-auth`, `ok+review`): the `delete-user` edge
+  function verifies the access token with `auth.getUser` instead of decoding it. Waiting for
+  Carles: merge, deploy the function, then switch off the dashboard's legacy JWT verification.
 
 Porting to mobile: the mobile repo gets its own `CLAUDE.md`, CI and a preview workflow in the
 sibling t00 PR; it uses the docs in this repo.

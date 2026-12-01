@@ -2,7 +2,7 @@
 
 > One task per session, top to bottom unless Carles reorders. State is in `docs/STATE.md`.
 > Open items from `docs/TASKS.md` (Tasks 1–5, the Task 4 "Later" list) stay there; they get the fields below when Carles schedules them. Nothing moves here from `docs/IDEAS.md` without his decision.
-> Last updated: 2026-12-01 (t00 close-out)
+> Last updated: 2026-12-01 (t02 session)
 
 ## Task format
 
@@ -17,13 +17,15 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t01 — Security task (in progress, first)
 
-- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Next: step 2.
+- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Step 2 is t02 (mobile PR #3 open). Next after t02 is deployed: step 3.
 - **Out of scope:** schema or RLS changes.
 - **accepted on:** live site + the Google Play app on a physical device.
 - **model:** opus · **effort:** high · **merge:** ok+review · **run:** attended
 - **Rollback:** every step before the last one is reversible from the Supabase dashboard. **Signal:** the site or the app stops loading data.
 
-## t02 — Account-deletion function: auth check in the function code
+## t02 — Account-deletion function: auth check in the function code (PR open)
+
+- **Status 2026-12-01:** mobile PR #3, review done (Ship). Waiting for Carles: merge → deploy `delete-user` → switch off "Verify JWT with legacy secret" → acceptance below, including a made-up token that must get 401.
 
 - **Goal:** the `delete-user` edge function does its own auth check with Supabase, as the new Supabase key system requires, so the dashboard's legacy JWT verification can be switched off. Runs inside t01, before its final steps.
 - **Out of scope:** other functions, the app's delete-account UI.
@@ -48,7 +50,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t05 — Web preview per PR
 
-- **Goal:** every web PR gets a preview URL. Enable Amplify previews (or choose another route), give previews their own variables, make `postbuild` skip IndexNow outside `main`, and decide what happens to the stale `beta-deploy` Amplify branch.
+- **Goal:** every web PR gets a preview URL. Enable Amplify previews (or choose another route), give previews their own variables, make `postbuild` skip IndexNow outside `main`, (the stale `beta-deploy` Amplify branch is disconnected by Carles, decided 2026-12-01).
 - **Out of scope:** changing the hosting provider.
 - **accepted on:** a test PR showing its preview URL.
 - **model:** opus · **effort:** medium · **merge:** ok+review · **run:** attended
