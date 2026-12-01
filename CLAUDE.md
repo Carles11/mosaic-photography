@@ -158,3 +158,25 @@ Outreach and social status live in Carles11/rio-outreach-hub and Carles11/rio-so
 - `docs/features/photographers.md` — photographer pages, data, timeline
 - `docs/data-model.md` — Supabase tables, data shapes
 - `docs/conventions.md` — coding conventions
+
+---
+
+## Workflow (full-automation pilot, since t00, 2026-12-01)
+
+Carles verifies and approves; the agent does code, tests, commits, PRs and docs against GitHub.
+
+- **Where things are:** current state `docs/STATE.md` · queue `docs/NEXT-SESSION.md` · traps `docs/GOTCHAS.md` · money `docs/COSTS.md` · owners `docs/ACCOUNTS.md` · index `docs/ROADMAP.md`. `docs/TASKS.md` stays the history and backlog: append under the task, never rewrite. The mobile repo (`Carles11/mosaic-photography-app`) uses these same docs.
+- **Branches:** `tNN-<topic>`, one PR per task. Never push to `main`: every push to `main` deploys to production (Amplify).
+- **Merge levels**
+  - `auto`: the agent merges on green CI, only when the diff touches nothing but `docs/**` or `README.md`. Never `CLAUDE.md`, `.github/**`, `.claude/**`, `eas.json`, `app.config.*`, `package.json`, the lockfile, migrations, or published content.
+  - `ok` (default): Carles's visual ok.
+  - `ok+review`: auth, payments, data migrations, workflows, store submissions. A quality review of the PR comes first, with its result in the PR.
+- **Before every merge:** confirm through the GitHub API that all checks are green. Log in `docs/STATE.md` every case where a protected `main` would have blocked the merge (red or pending checks, branch behind, direct push).
+- **Rollback plan:** every `ok+review` task and every store submission states how it is undone and which signal triggers it.
+- **Production incident:** revert first, tell Carles, then record cause and lesson in `docs/GOTCHAS.md`.
+- **Evidence:** every PR shows how it was verified (command + output, or screenshots), including "none".
+- **Three failures:** after three failed attempts on the same check, stop and hand it to Carles with what was tried.
+- **Tests:** never skip, retry or add sleeps to a flaky test. Flag any assertion that was weakened or removed.
+- **Production:** agents never hold production credentials (database, live keys). See "What is production" in `docs/STATE.md` before testing anything that writes.
+- **Not the agent's:** accounts, plans, billing, store listings, creating tokens or secrets, accepting terms.
+- **Language:** everything in the repo is in English.

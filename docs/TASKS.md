@@ -8,7 +8,7 @@
 > "Porting to mobile" at the bottom.
 >
 > Status legend: `[ ]` todo · `[~]` in progress · `[x]` done
-> Last reviewed: 2026-11-16
+> Last reviewed: 2026-12-01
 
 ---
 
@@ -1359,6 +1359,27 @@ Bug reported by Carles 2026-11-10 (store app, not logged in). **Scheduled: next 
   - UX note from testing → `docs/IDEAS.md` Idea 5 (commenting hard to find).
 
 Porting to web: check the web gallery handles logged-out favorite/comment taps the same way.
+
+---
+
+## Task 8 — Move Mosaic to full-automation (pilot)
+
+`[~]` **Goal:** the agent does code, tests, commits, PRs and docs against GitHub; Carles verifies
+and approves. Mosaic (web + the published app) is the pilot for the method.
+
+- **2026-12-01, session 1 (audit, no changes):** both repos audited read-only. Full report in the
+  Claude project doc `claude/2026-12-01-auditoria-full-automation.md` (Spanish).
+- **2026-12-01, t00:** working layer added in PRs on branch `t00-full-automation` in both repos:
+  workflow section in `CLAUDE.md`, `docs/STATE.md` (current state), `docs/NEXT-SESSION.md` (queue,
+  t01–t12 and pilot tasks p1–p6), `docs/GOTCHAS.md`, `docs/COSTS.md`, `docs/ACCOUNTS.md`,
+  `docs/ROADMAP.md`, and CI on pull requests.
+- **From now on:** this file stays the history and backlog (append under the task, as before).
+  Current state is `docs/STATE.md`; what runs next is `docs/NEXT-SESSION.md`. Open items here get
+  scheduled there only when Carles decides.
+- **Open first:** t01, a security task; its details are kept out of this public repo until closed.
+
+Porting to mobile: the mobile repo gets its own `CLAUDE.md`, CI and a preview workflow in the
+sibling t00 PR; it uses the docs in this repo.
 
 ---
 

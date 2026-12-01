@@ -1,0 +1,28 @@
+name: ci
+
+# Static checks only. No `yarn build` here on purpose: `postbuild` needs the
+# production service role key and pings IndexNow (see docs/GOTCHAS.md).
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as amplify.yml
+          cache: yarn
+      - run: yarn install --frozen-lockfile
+      - run: yarn tsc --noEmit
+      - run: yarn lint
+      - run: yarn test
