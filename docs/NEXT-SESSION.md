@@ -17,7 +17,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t01 — Security task (in progress, first)
 
-- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Step 2 is t02 (mobile PR #3 open). Next after t02 is deployed: step 3.
+- **Goal:** close the security task found in the 2026-12-01 audit. Steps and details are in the Claude project doc `claude/2026-12-01-t01-plan-y-anexo.md`, not in this public repo. Step 1 done (Carles, 2026-12-01). Step 2 (t02) done 2026-12-01. Next: step 3.
 - **Out of scope:** schema or RLS changes.
 - **accepted on:** live site + the Google Play app on a physical device.
 - **model:** opus · **effort:** high · **merge:** ok+review · **run:** attended
@@ -25,7 +25,7 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 
 ## t02 — Account-deletion function: auth check in the function code (PR open)
 
-- **Status 2026-12-01:** mobile PR #3, review done (Ship). Waiting for Carles: merge → deploy `delete-user` → switch off "Verify JWT with legacy secret" → acceptance below, including a made-up token that must get 401.
+- **Status 2026-12-01:** mobile PR #3 merged; function deployed from the dashboard; "Verify JWT with legacy secret" switched off; a made-up token gets `401 Invalid access token` (dashboard Test panel). **Still open:** deleting a throwaway account in a development build, added to the grouped device/simulator pass (t06).
 
 - **Goal:** the `delete-user` edge function does its own auth check with Supabase, as the new Supabase key system requires, so the dashboard's legacy JWT verification can be switched off. Runs inside t01, before its final steps.
 - **Out of scope:** other functions, the app's delete-account UI.
