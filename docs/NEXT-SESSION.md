@@ -2,7 +2,7 @@
 
 > One task per session, top to bottom unless Carles reorders. State is in `docs/STATE.md`.
 > Open items from `docs/TASKS.md` (Tasks 1–5, the Task 4 "Later" list) stay there; they get the fields below when Carles schedules them. Nothing moves here from `docs/IDEAS.md` without his decision.
-> Last updated: 2026-12-01 (t02 session)
+> Last updated: 2026-12-31 (t13 and t14 queued)
 
 ## Task format
 
@@ -14,6 +14,8 @@ Models: Opus by default; Fable only for plans, architecture or what Opus could n
 Physical-device checks are grouped into one pass for Carles at the end of a batch: magic-link login, password reset, one universal link, saving an image to the phone gallery, installing from Google Play.
 
 ---
+
+> **Order (Carles, 2026-12-31):** the next session runs **t13** (read-only research). t01 step 4 follows it and still comes before every other code task. t14 waits for Carles's go after t13.
 
 ## t01 — Security task (in progress, first)
 
@@ -107,6 +109,26 @@ Physical-device checks are grouped into one pass for Carles at the end of a batc
 - **Out of scope:** sitemap changes.
 - **accepted on:** the `[IndexNow]` line in an Amplify build log.
 - **model:** sonnet · **effort:** medium · **merge:** ok · **run:** attended (Carles reads the log)
+
+## t13 — Why Google brings no users, and a plan for the nude niche on the web (next session)
+
+- **Goal:** one research report, `docs/research/<date>-google-and-nude-niche.md`, that answers two questions with data and ends in a ranked list of proposed tasks for Carles to choose from.
+  1. **Why does Google send almost no visitors?** Known so far (Task 3, Task 5): −83 % impressions after the June 2026 spam update; Google 347 query clicks against Bing's 21.3K in 12 months; the homepage takes 330 of 334 search clicks. To check: indexing and crawl state per page type, SafeSearch classification of the site, whether the age-gate dialog is treated as an interstitial, which queries show impressions without clicks, what the sites that do rank for "vintage / public domain nude photography" have that Mosaic lacks (content depth, links, page types), and whether the 2026-10 fixes moved anything.
+  2. **How can the web use the nude niche better?** Starting points: `docs/IDEAS.md` Idea 2 and option I in `docs/strategy/2026-10-keep-or-kill.md` §6. Candidate page types and queries (per photographer, per period, per technique, artist reference), with search demand where it can be measured.
+- **Out of scope:** any code or content change; the mobile app (Carles, 2026-12-31: web only); anything that makes the nude content look less documentary (no sexualised wording, no AI on nude images, nothing adult-adjacent); the 18 images flagged `exclude_from_index` stay out of search.
+- **accepted on:** reading the report.
+- **model:** fable · **effort:** high · **merge:** auto (docs only) · **run:** attended (Carles signs in to Google Search Console and Bing Webmaster Tools in Chrome; the agent reads, changes nothing there)
+- **Method:** the `seo-audit` skill (read-only) on the live site, plus Search Console and Bing data for the last 16 months.
+
+## t14 — Money test: paid print files, then a book (waits for Carles's go after t13)
+
+- **Idea (Carles, 2026-12-31):** put a price on the photographs; buying several earns the Mosaic book, which is also sold on the site at a fixed price. Carles lays the book out in Affinity as a separate project.
+- **Proposed shape (agent, not decided):** screen sizes stay free (search traffic depends on "free"); the paid product is the print-quality file, sold as a pack per photographer, non-nude first. First reward: a digital book (PDF) per photographer. The printed book follows only after sales, print-on-demand, cheaper for earlier buyers. Web only: in the app, digital goods must use store billing.
+- **Goal of the first session:** a plan, not code: check the nudity policies of payment providers and print-on-demand printers that work with Carles's German business, choose a hosted checkout (no payment code in the repo for the test), fix pack contents and price, and a waiting list for the book.
+- **Out of scope:** the mobile app; charging for access to the images themselves; the 18 flagged images in any paid product or book; accounts, plans and terms (Carles's).
+- **accepted on:** reading the plan. Any build that follows is its own `ok+review` task with a payments sandbox.
+- **model:** fable (plan) · **effort:** medium · **merge:** auto (docs only) · **run:** attended
+- **Ties to:** Task 5 option E and B; checkpoint 2027-02-28 (at least 1 sale).
 
 ---
 
