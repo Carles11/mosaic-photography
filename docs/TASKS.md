@@ -843,6 +843,8 @@ Weekly averages, Bing web (clicks/day · impr/day · avg pos):
 - GA4 property data for the same window
 - Exact drop start date and magnitude
 
+- **2026-12-31:** Carles: Google should bring far more visitors; research queued as **t13** in `docs/NEXT-SESSION.md` (read-only, web only), next session.
+
 ---
 
 ## Task 4 — Fix findings from the Ponytail code audit (2026-10-20)
@@ -1242,6 +1244,8 @@ Photobook parked (results only). Details in the doc §2–3, §6.
       the `apple-app-site-association` file. Outside the repo: AlternativeTo listing (social hub).
       Watch: the scheduled task "Mosaic – Monday brief" (Mon 08:52 Santiago) now checks the App Store
       listing each week and puts "iOS app is off the App Store" first in its report when it is down.
+
+- **2026-12-31:** Carles's idea (paid photographs; buying several earns the Mosaic book, also sold at a fixed price) queued as **t14** in `docs/NEXT-SESSION.md`, plan first, web only. Traffic comes first: **t13** (why Google brings no users; nude niche on the web).
 
 Porting to mobile: app monetization options (§6 F) are mobile work if chosen.
 

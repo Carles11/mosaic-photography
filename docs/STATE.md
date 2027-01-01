@@ -3,7 +3,7 @@
 > The current, true state in one page. Update it at the end of every session.
 > History and findings stay in `docs/TASKS.md`. The queue is `docs/NEXT-SESSION.md`.
 > This repo is public: no secrets, account IDs or email addresses here.
-> Last updated: 2026-12-01 (t02 session)
+> Last updated: 2026-12-31 (queue change only; the facts below were checked 2026-12-01)
 
 ## Phase
 
@@ -78,6 +78,11 @@ Both repos are public. Neither default branch is protected (see the log at the e
 - Development database: go with the recommendation, decided inside t04.
 - Branch protection: stay in logging mode for now; decide again once CI is stable in both repos (after t03).
 - A new Android development build (runtime 1.4.1) is authorised.
+
+## Decisions (Carles, 2026-12-31)
+
+- The next session is t13: research into why Google sends almost no visitors and how the web can use the nude niche better. Web only, not the mobile app.
+- His idea of paid photographs plus a Mosaic book is queued as t14 (plan first); it waits for his go after t13.
 
 ## Log: cases where a protected default branch would have blocked a merge
 
